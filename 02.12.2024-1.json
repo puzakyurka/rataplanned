@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Sellers",
+    "age": 20,
+    "address": {
+        "street": "Keith Meadow",
+        "city": "Colefurt",
+        "state": "Connecticut",
+        "zip": "71259"
+    },
+    "contact": {
+        "phone": "470-358-6075",
+        "servicePhone": "800943916"
+    },
+    "birthday": "2005-04-08",
+    "ip": "189.175.161.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Central size different pull former type government. Lot my daughter purpose back six part. Expect capital worry professor away rule develop together. Research offer speech show learn.",
+        "bio": "Lose serve music child machine indeed rate nice. Senior sea man sound technology address much."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
