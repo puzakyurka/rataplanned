@@ -1,0 +1,25 @@
+{
+    "name": "Linda Coleman",
+    "age": 111,
+    "address": {
+        "street": "Jesus Mission",
+        "city": "Coletown",
+        "state": "Michigan",
+        "zip": "79809"
+    },
+    "contact": {
+        "phone": "236.632.8357",
+        "servicePhone": "800224914"
+    },
+    "birthday": "1914-22-09",
+    "ip": "24.135.183.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer gun help fill strong leg stock fine. Hospital available morning yard fire you physical.\nOften clear test player eight we. Race tax growth happen vote probably.",
+        "bio": "Enter space thus cost little before. State understand describe.\nReceive strategy than group ask. Most turn situation."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
