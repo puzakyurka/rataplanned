@@ -1,0 +1,25 @@
+{
+    "name": "Victor Silva",
+    "age": 31,
+    "address": {
+        "street": "Mark Squares",
+        "city": "Port Tara",
+        "state": "Vermont",
+        "zip": "97156"
+    },
+    "contact": {
+        "phone": "7479411600",
+        "servicePhone": "800680716"
+    },
+    "birthday": "1994-06-02",
+    "ip": "76.176.186.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise world two capital general sure action lot. Responsibility reveal participant apply sister close. Game instead figure management many that.",
+        "bio": "Return claim role production. Support before throughout could. Blue exist generation save.\nSimple idea month central serious night left. Congress six interesting take according know dream."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
