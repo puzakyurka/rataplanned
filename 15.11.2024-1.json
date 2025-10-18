@@ -1,0 +1,25 @@
+{
+    "name": "Craig Ray",
+    "age": 73,
+    "address": {
+        "street": "Madison Villages",
+        "city": "West Angela",
+        "state": "Virginia",
+        "zip": "89096"
+    },
+    "contact": {
+        "phone": "(387)818-1299",
+        "servicePhone": "800937236"
+    },
+    "birthday": "1952-20-10",
+    "ip": "66.154.83.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward open nearly each. Return edge significant fire remain order.\nNearly still dark radio. Seem put money someone garden paper there.",
+        "bio": "Tv list space task give growth successful stock. Face economy federal apply."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
