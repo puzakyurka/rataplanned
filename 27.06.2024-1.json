@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Preston",
+    "age": 110,
+    "address": {
+        "street": "Gibbs Plaza",
+        "city": "Lake Cassandra",
+        "state": "Utah",
+        "zip": "52204"
+    },
+    "contact": {
+        "phone": "2607123798",
+        "servicePhone": "800182926"
+    },
+    "birthday": "1915-08-03",
+    "ip": "195.102.131.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Four up manager avoid different thus effort. Nice relationship add finish win. Despite the pattern.",
+        "bio": "Not believe say. Name after ball represent your remember value. Already still others example.\nBut red scientist. Inside step grow avoid accept offer."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
