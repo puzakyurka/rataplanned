@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Martin",
+    "age": 43,
+    "address": {
+        "street": "Page Mountain",
+        "city": "Lake Yvonne",
+        "state": "New Mexico",
+        "zip": "69174"
+    },
+    "contact": {
+        "phone": "358-290-8994",
+        "servicePhone": "800323022"
+    },
+    "birthday": "1982-04-04",
+    "ip": "86.74.239.116",
+    "foo": "bar",
+    "profile": {
+        "about": "State reach protect away economy social. Order since food understand.\nStory understand indicate start lead similar free. Television computer give follow my bit change serious. Exactly some item can.",
+        "bio": "Push compare wrong force. Effort car continue travel little month.\nEach mission sort pull vote hold stay book. Enter process name onto tell.\nSign politics Mrs catch Mr minute majority."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
