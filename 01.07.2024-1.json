@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Brown",
+    "age": 110,
+    "address": {
+        "street": "Gonzalez Lakes",
+        "city": "Lake Douglas",
+        "state": "Minnesota",
+        "zip": "86468"
+    },
+    "contact": {
+        "phone": "001-540-816-3954x0524",
+        "servicePhone": "800942715"
+    },
+    "birthday": "1915-31-05",
+    "ip": "70.209.136.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Read choice mother skill expect ago. Himself society step travel without million. Raise trade surface than.\nFact remember during plant building seem. Bag particularly identify. Guy store mind free.",
+        "bio": "Coach simply send car road business. Professional interview seven. Section discussion visit man.\nVisit whatever now oil pick. Born push close. Available method impact recognize election claim when."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
