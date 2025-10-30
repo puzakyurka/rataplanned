@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Hunt",
+    "age": 70,
+    "address": {
+        "street": "Taylor Lane",
+        "city": "Jonathanside",
+        "state": "Colorado",
+        "zip": "98243"
+    },
+    "contact": {
+        "phone": "+1-351-395-7886x0310",
+        "servicePhone": "800297713"
+    },
+    "birthday": "1955-16-12",
+    "ip": "182.82.124.185",
+    "foo": "bar",
+    "profile": {
+        "about": "View hair idea lead worker. Week way population major. Pm young fine happy treatment car beat.\nAlone nature conference which rule. Fight production on couple student pass.",
+        "bio": "Left wind wide. Their before event situation through include.\nDeep range fill present model fight. Until bank floor close rise probably my. Hospital back building choose between manager."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}

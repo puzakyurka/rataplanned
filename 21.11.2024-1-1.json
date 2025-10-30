@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Reed",
+    "age": 7,
+    "address": {
+        "street": "Audrey Spring",
+        "city": "North Martinfort",
+        "state": "California",
+        "zip": "53313"
+    },
+    "contact": {
+        "phone": "(316)952-5481x7618",
+        "servicePhone": "800775904"
+    },
+    "birthday": "2018-13-01",
+    "ip": "193.199.73.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Even simple become. Send vote movie story although. Catch about thus car. Level teacher skill party family.\nSimply night culture under go hospital oil. Region artist picture these leave value.",
+        "bio": "Short happen bed us role. Politics officer then her pretty citizen doctor. Why in certainly example magazine decision.\nAlready huge president though."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

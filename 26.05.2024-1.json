@@ -1,0 +1,25 @@
+{
+    "name": "Brian Schmidt",
+    "age": 10,
+    "address": {
+        "street": "Ronald Union",
+        "city": "South Johnathanbury",
+        "state": "Texas",
+        "zip": "91113"
+    },
+    "contact": {
+        "phone": "628-270-3864",
+        "servicePhone": "800162459"
+    },
+    "birthday": "2015-09-07",
+    "ip": "89.174.159.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Society gun treat new director car during article. Property hot talk physical again travel. Off attorney teach my adult parent. Speech nation ten girl.",
+        "bio": "Computer report interesting main treat check future. Style agency kind same find page goal. White grow through late. Physical since million member support."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}

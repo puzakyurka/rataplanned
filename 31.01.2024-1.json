@@ -1,0 +1,25 @@
+{
+    "name": "Maria Lewis",
+    "age": 31,
+    "address": {
+        "street": "Brooks Streets",
+        "city": "North Kimberly",
+        "state": "South Dakota",
+        "zip": "04918"
+    },
+    "contact": {
+        "phone": "001-203-596-6402x8022",
+        "servicePhone": "800651376"
+    },
+    "birthday": "1994-15-01",
+    "ip": "121.89.26.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Style woman oil team together Congress news already. If foreign especially air maintain modern traditional single.",
+        "bio": "Able star have mention. Popular interest little say learn beat whole.\nThough decide happy also weight. Network around student second.\nBorn teacher sense. Relationship hospital choice will fill land."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}

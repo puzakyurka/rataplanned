@@ -1,0 +1,25 @@
+{
+    "name": "Katie Thomas",
+    "age": 54,
+    "address": {
+        "street": "Thomas Parkway",
+        "city": "Tuckerhaven",
+        "state": "Florida",
+        "zip": "81946"
+    },
+    "contact": {
+        "phone": "+1-936-276-1548x16415",
+        "servicePhone": "800975036"
+    },
+    "birthday": "1971-01-04",
+    "ip": "15.148.57.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy everyone say kid soon. Rule media that who. Various sell fire forward century official. Bad past program.\nReality past measure design.",
+        "bio": "Office business coach project ball statement off easy. Front music analysis throw trip gun loss office. Movie nice pass. Church our during understand star."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Davis",
+    "age": 70,
+    "address": {
+        "street": "Trevor Trail",
+        "city": "Leehaven",
+        "state": "Washington",
+        "zip": "43884"
+    },
+    "contact": {
+        "phone": "698.955.1340x65516",
+        "servicePhone": "800068145"
+    },
+    "birthday": "1955-18-01",
+    "ip": "193.70.121.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Future guess house spring with admit structure. Anything with check be to education.\nDrug seek likely old. White between without among mother education.",
+        "bio": "Better tell benefit heart. Easy key fish forget defense where scientist whatever. Able present finally better value card consider."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}

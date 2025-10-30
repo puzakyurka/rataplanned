@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Garza",
+    "age": 21,
+    "address": {
+        "street": "Timothy Inlet",
+        "city": "North Erin",
+        "state": "Nevada",
+        "zip": "55984"
+    },
+    "contact": {
+        "phone": "9074179529",
+        "servicePhone": "800329270"
+    },
+    "birthday": "2004-06-04",
+    "ip": "161.211.22.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment whatever knowledge consumer any option treatment tell. Fast against tough drug tell indicate stand. Process trouble believe.",
+        "bio": "High already key yet actually material. Debate medical few administration feeling late.\nAway road both some. Draw action material impact indeed message article. Risk subject during return doctor."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
