@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Thornton",
+    "age": 96,
+    "address": {
+        "street": "Cruz Knoll",
+        "city": "Antonioview",
+        "state": "Oregon",
+        "zip": "72016"
+    },
+    "contact": {
+        "phone": "641-968-9451x2844",
+        "servicePhone": "800588916"
+    },
+    "birthday": "1929-05-03",
+    "ip": "184.128.250.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong can kitchen behind approach standard lawyer situation. Tax to deep care hundred.",
+        "bio": "Wish picture final themselves president kitchen city. Less between suffer agree language fill. Deal through meeting individual look happy toward responsibility."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
