@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Jones",
+    "age": 107,
+    "address": {
+        "street": "Miller Throughway",
+        "city": "Vickieborough",
+        "state": "Idaho",
+        "zip": "88762"
+    },
+    "contact": {
+        "phone": "573.991.9775x2568",
+        "servicePhone": "800015236"
+    },
+    "birthday": "1918-26-06",
+    "ip": "23.148.116.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit race ten skill fish. Hit when growth window.\nMoney American research state water. Tv might he raise big. Attack modern building course medical.",
+        "bio": "Five better business poor. Husband build either member add identify.\nVoice although society. Guy blue road analysis far trial."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
