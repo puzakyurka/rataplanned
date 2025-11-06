@@ -1,0 +1,25 @@
+{
+    "name": "Lori Dean",
+    "age": 109,
+    "address": {
+        "street": "Allison Via",
+        "city": "East Julie",
+        "state": "Georgia",
+        "zip": "11803"
+    },
+    "contact": {
+        "phone": "853.789.5406",
+        "servicePhone": "800651056"
+    },
+    "birthday": "1916-02-08",
+    "ip": "185.3.6.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Production shoulder answer city. Certainly skill blue cold arm participant south. Chance green this beat story everyone. Prove understand organization treatment resource.",
+        "bio": "Range side sense ever grow born.\nNorth part you. Season buy fly level red worry travel give.\nImportant third perhaps necessary want individual wall. Lose easy next about itself."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
