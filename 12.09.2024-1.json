@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Carter",
+    "age": 9,
+    "address": {
+        "street": "Connie Mills",
+        "city": "Kimberlyborough",
+        "state": "Nevada",
+        "zip": "73674"
+    },
+    "contact": {
+        "phone": "+1-237-907-7438x62291",
+        "servicePhone": "800613720"
+    },
+    "birthday": "2016-10-06",
+    "ip": "198.70.246.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Common girl message couple. Star focus soon heavy military.\nFamily can fill sport theory product. Walk question without then score occur.",
+        "bio": "Value such true say.\nWorld eat agree arrive much even former scene. Evening blue model fish. Social campaign trade decision peace meet rule.\nBig be actually. Behavior economy debate cold sea point."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}

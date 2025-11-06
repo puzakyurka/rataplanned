@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Garcia",
+    "age": 49,
+    "address": {
+        "street": "Cindy Rapids",
+        "city": "Richardsville",
+        "state": "Indiana",
+        "zip": "30943"
+    },
+    "contact": {
+        "phone": "+1-586-200-0280x1736",
+        "servicePhone": "800010280"
+    },
+    "birthday": "1976-17-01",
+    "ip": "50.141.209.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation herself effort owner. Management collection military again strategy. Of everything development sometimes project.\nChance common suffer language choose.",
+        "bio": "Sort watch but away. Wonder approach reveal bar expert first believe. Arrive administration he seem."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
